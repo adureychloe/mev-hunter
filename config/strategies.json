@@ -1,0 +1,55 @@
+{
+  "arbitrage": {
+    "enabled": true,
+    "minProfit": "0.01",
+    "maxGasPrice": 50,
+    "maxPosition": "10",
+    "dailyLimit": 100,
+    "dexes": [
+      "uniswap",
+      "sushiswap", 
+      "curve",
+      "balancer"
+    ]
+  },
+  "sandwich": {
+    "enabled": false,
+    "minProfit": "0.05",
+    "maxGasPrice": 30,
+    "maxPosition": "5",
+    "dailyLimit": 20,
+    "minVictimSize": "5",
+    "maxPriceImpact": 0.05
+  },
+  "liquidation": {
+    "enabled": true,
+    "minProfit": "0.1",
+    "maxGasPrice": 100,
+    "maxPosition": "50",
+    "dailyLimit": 50,
+    "protocols": [
+      "aave",
+      "compound",
+      "maker"
+    ]
+  },
+  "crossChain": {
+    "enabled": false,
+    "minProfit": "0.5",
+    "maxGasPrice": 200,
+    "maxPosition": "100",
+    "dailyLimit": 10,
+    "chains": [
+      "ethereum",
+      "polygon",
+      "arbitrum"
+    ]
+  },
+  "risk": {
+    "maxPositionSize": 10,
+    "maxDailyLoss": 1,
+    "maxGasPrice": 50,
+    "maxExecutionsPerDay": 100,
+    "minProfitThreshold": 0.01
+  }
+}
